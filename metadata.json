@@ -1,0 +1,8 @@
+{
+  "name": "Vision Sync",
+  "description": "An AI-powered ambient soundscape generator that synchronizes your environment with music or nature sounds. Features real-time object detection, facial expression analysis, and a integrated focus timer.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
